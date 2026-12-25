@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — RailAllowance</title>
+  <meta name="description" content="Privacy Policy for the RailAllowance Android app (com.railallowance.app)." />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #1a2433;
+      --text-muted: #526071;
+      --brand: #002b52;
+      --brand-soft: #eaf1f8;
+      --border: #dde3ea;
+      --warn-bg: #fff8eb;
+      --warn-border: #e6b85c;
+      --warn-text: #5c3d00;
+      --link: #0b57a4;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e141b;
+        --surface: #161f29;
+        --text: #e6edf3;
+        --text-muted: #9fb0c2;
+        --brand: #5aa3e8;
+        --brand-soft: #1a2b3d;
+        --border: #283545;
+        --warn-bg: #2b2210;
+        --warn-border: #8a6922;
+        --warn-text: #f5d88f;
+        --link: #70b5f9;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: #002b52;
+      color: #ffffff;
+      padding: 36px 20px 32px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      color: #d6e4f2;
+      font-size: 0.96rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #f0f6fc;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .disclaimer {
+      background-color: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .disclaimer strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .summary-box {
+      background-color: var(--brand-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .summary-box strong {
+      color: var(--brand);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--brand);
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    h3 {
+      font-size: 1.02rem;
+      margin: 18px 0 6px;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--brand-soft);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .contact-box {
+      background-color: var(--brand-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 22px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 28px 16px 24px;
+      }
+
+      header h1 {
+        font-size: 1.55rem;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>RailAllowance — Offline Duty Logbook &amp; Allowance Calculator</p>
+    <div class="meta-pills">
+      <span class="pill">Package: com.railallowance.app</span>
+      <span class="pill">Effective Date: December 25, 2026</span>
+      <span class="pill">Last Updated: December 25, 2026</span>
+    </div>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="disclaimer">
+        <strong>Independent Utility App Disclaimer</strong>
+        RailAllowance is an independent utility application built to help users maintain personal duty logs and calculate Travelling Allowance (TA) and Night Duty Allowance (NDA). It is <strong>not affiliated with, endorsed by, authorized by, or representing Indian Railways or any government entity</strong>.
+      </div>
+
+      <div class="summary-box">
+        <strong>Short Summary:</strong> RailAllowance is an offline-first app. All records you enter are stored locally on your device. We do <strong>not</strong> operate a backend server to collect your data, we do <strong>not</strong> show ads, we do <strong>not</strong> use third-party analytics or tracking SDKs, and we do <strong>not</strong> sell or share your personal information.
+      </div>
+
+      <h2>1. Scope</h2>
+      <p>
+        This Privacy Policy explains how <strong>RailAllowance</strong> (<code>com.railallowance.app</code>) handles information when you install and use the application on Android. By using the app, you agree to the practices described here.
+      </p>
+
+      <h2>2. Information Stored on Your Device</h2>
+      <p>
+        Because RailAllowance works offline without requiring a cloud account, all information you enter is stored strictly inside the app's local storage on your device (a local SQLite database and AsyncStorage):
+      </p>
+      <ul>
+        <li>
+          <strong>Crew Profile Details (entered by you):</strong> Name, designation, district/HQ, PF number, pay level, date of appointment, basic pay, grade pay, scale, NDA rate, and optional metadata (zone, branch, division, TA rate), along with any effective-date rate history you record.
+        </li>
+        <li>
+          <strong>Duty Log Entries (entered by you):</strong> Date, entry type (duty, rest, or leave), claim mode, train number, origin and destination stations, departure and arrival dates/times, distance (km), journey objective, Night Duty Allowance (NDA) on-duty/off-duty timestamps, and calculated TA/NDA records and monthly summaries.
+        </li>
+        <li>
+          <strong>Local App Preferences &amp; Metadata:</strong> Light/dark theme choice, local install date and trial status, and—if you grant access via Android's folder picker—the saved Downloads folder URI so subsequent PDF exports can be saved with one tap.
+        </li>
+      </ul>
+      <p>
+        The developer does <strong>not</strong> receive, view, upload, or store any of this information on developer-operated servers.
+      </p>
+
+      <h2>3. Android Auto Backup &amp; Device Transfer</h2>
+      <p>
+        For Google Play installs, Android Auto Backup and device-to-device transfer are enabled in the app manifest. This means Android may automatically back up your local app database (<code>railallowance.db</code>), profile/preference storage (<code>RKStorage</code>), and app preferences to <strong>your own encrypted Google account</strong> (typically over Wi-Fi while charging), subject to your Google storage quota and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>.
+      </p>
+      <p>
+        Temporary exported PDF cache files are automatically excluded from backup by Android. You can turn Android Auto Backup on or off, or delete existing backups, at any time under <strong>Android Settings &rarr; Google &rarr; Backup</strong>.
+      </p>
+
+      <h2>4. Device Permissions &amp; How They Are Used</h2>
+      <ul>
+        <li>
+          <strong>Notifications (Optional):</strong> Used solely to show a local on-device notification confirming that a generated PDF has been saved to your Downloads folder. RailAllowance does not send remote push notifications or transmit notification tokens to any server.
+        </li>
+        <li>
+          <strong>Files / Folders (Storage Access Framework):</strong> When you save a PDF to your device, Android prompts you to select a destination folder (such as <em>Downloads</em>). The app accesses only the folder you explicitly choose and saves the exported PDF there.
+        </li>
+        <li>
+          <strong>Sharing &amp; Printing:</strong> Printable A4 PDFs are generated locally in the app's temporary cache (older temporary files are cleaned up automatically). A PDF leaves the app only when you explicitly save it, print it, or share it using Android's system share sheet or print service.
+        </li>
+      </ul>
+
+      <h2>5. Data Collection, Sharing &amp; Third Parties</h2>
+      <ul>
+        <li><strong>No Ads &amp; No Tracking:</strong> RailAllowance does not include advertising SDKs, third-party analytics, or behavioral tracking tools.</li>
+        <li><strong>No Sale of Data:</strong> We do not collect, sell, rent, or trade your personal or employment information.</li>
+        <li>
+          <strong>Platform Services You Control:</strong> Data leaves your device only through Android/Google platform features you control or invoke—specifically Android Auto Backup (if enabled on your device) and any app or printer you choose when exporting, sharing, or printing a PDF.
+        </li>
+      </ul>
+
+      <h2>6. Free Trial &amp; In-App Subscriptions</h2>
+      <p>
+        RailAllowance tracks its 2-month free trial period locally on your device. If paid subscriptions or in-app purchases are offered through Google Play Billing, all payment transactions are processed securely by Google Play under Google's terms and privacy policy. RailAllowance does not collect or store your credit card, debit card, bank account, or UPI details.
+      </p>
+
+      <h2>7. Data Security</h2>
+      <p>
+        Your records stay in your device's private app storage, protected by Android's application sandboxing and your device lock screen/encryption. Any backup managed by Android Auto Backup is encrypted under your Google account. Once you export a PDF to your Downloads folder or share it via another app (such as email or messaging), its security is governed by your device settings and that third-party app's privacy policy.
+      </p>
+
+      <h2>8. Data Retention &amp; Deletion</h2>
+      <p>
+        You have full control over your data because there are no developer-hosted accounts or servers:
+      </p>
+      <ul>
+        <li><strong>Edit or Delete Entries:</strong> Modify or remove individual duty log entries directly inside the app.</li>
+        <li><strong>Sign Out:</strong> Inside <strong>Settings &rarr; Sign Out</strong> returns you to the sign-in screen while keeping your local data intact.</li>
+        <li><strong>Reset Crew Profile:</strong> Inside <strong>Settings &rarr; Reset Crew Profile</strong> clears your saved profile details while keeping your duty logs.</li>
+        <li><strong>Delete Account (All Local Data):</strong> Inside <strong>Settings &rarr; Delete Account</strong> permanently deletes your saved crew profile and all duty logs stored on the device.</li>
+        <li><strong>Clear Storage / Uninstall:</strong> You can also clear app data in <strong>Android Settings &rarr; Apps &rarr; RailAllowance &rarr; Storage</strong> or uninstall the app to remove all local databases and preferences.</li>
+        <li><strong>Delete Cloud Backup Copy:</strong> If Android Auto Backup is enabled on your device, you can manage or delete the app's backup under <strong>Android Settings &rarr; Google &rarr; Backup</strong>.</li>
+      </ul>
+
+      <h2>9. Children's Privacy</h2>
+      <p>
+        RailAllowance is intended for adult working professionals and is not directed at children under 13 years of age (or the applicable minimum age in your country). We do not knowingly collect personal information from children.
+      </p>
+
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time (for example, when adding new features such as Google Play Billing). Any changes will be posted on this page with an updated <strong>Last Updated</strong> date.
+      </p>
+
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have any questions or requests regarding this Privacy Policy or the RailAllowance app, please contact the developer:
+      </p>
+      <div class="contact-box">
+        <p><strong>App Name:</strong> RailAllowance (<code>com.railallowance.app</code>)</p>
+        <p><strong>Developer:</strong> Harsh Pandit</p>
+        <p><strong>Email:</strong> <a href="mailto:YOUR_SUPPORT_EMAIL@example.com">railallowance1@gmail.com
+</a></p>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 RailAllowance &middot; Independent utility app, not affiliated with Indian Railways.
+    </footer>
+  </main>
+</body>
+</html>
