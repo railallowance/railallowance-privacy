@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms of Service, Disclaimer &amp; Copyright — RailAllowance</title>
+  <meta name="description" content="Terms of Service, Independent App Disclaimer, and Copyright Notice for the RailAllowance Android app (com.railallowance.app)." />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --surface: #ffffff;
+      --text: #1a2433;
+      --text-muted: #526071;
+      --brand: #002b52;
+      --brand-soft: #eaf1f8;
+      --border: #dde3ea;
+      --warn-bg: #fff8eb;
+      --warn-border: #e6b85c;
+      --warn-text: #5c3d00;
+      --link: #0b57a4;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0e141b;
+        --surface: #161f29;
+        --text: #e6edf3;
+        --text-muted: #9fb0c2;
+        --brand: #5aa3e8;
+        --brand-soft: #1a2b3d;
+        --border: #283545;
+        --warn-bg: #2b2210;
+        --warn-border: #8a6922;
+        --warn-text: #f5d88f;
+        --link: #70b5f9;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background-color: #002b52;
+      color: #ffffff;
+      padding: 36px 20px 28px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    header p {
+      margin: 0;
+      color: #d6e4f2;
+      font-size: 0.96rem;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #f0f6fc;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+    }
+
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .nav-link {
+      color: #e6eff8;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-link:hover {
+      background: rgba(255, 255, 255, 0.18);
+      text-decoration: none;
+    }
+
+    .nav-link.active {
+      background: #ffffff;
+      color: #002b52;
+      border-color: #ffffff;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 24px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background-color: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .disclaimer {
+      background-color: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .disclaimer strong {
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .summary-box {
+      background-color: var(--brand-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+
+    .summary-box strong {
+      color: var(--brand);
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--brand);
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+      letter-spacing: -0.01em;
+    }
+
+    h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background-color: var(--brand-soft);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    .contact-box {
+      background-color: var(--brand-soft);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p {
+      margin: 4px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      margin-top: 22px;
+      padding: 0 12px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 28px 16px 22px;
+      }
+
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      .card {
+        padding: 20px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Terms of Service, Disclaimer &amp; Copyright</h1>
+    <p>RailAllowance — Offline Duty Logbook &amp; Allowance Calculator</p>
+    <div class="meta-pills">
+      <span class="pill">Package: com.railallowance.app</span>
+      <span class="pill">Effective Date: December 25, 2026</span>
+      <span class="pill">Last Updated: December 25, 2026</span>
+    </div>
+    <nav class="nav-links" aria-label="Legal documents">
+      <a class="nav-link" href="./index.html">Privacy Policy</a>
+      <a class="nav-link active" href="./terms.html">Terms, Disclaimer &amp; Copyright</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="card">
+      <div class="disclaimer">
+        <strong>Independent Utility App Disclaimer</strong>
+        RailAllowance is an independently developed personal utility app. It is <strong>not affiliated with, endorsed by, sponsored by, authorized by, or representing Indian Railways, the Ministry of Railways, IRCTC, or any government entity</strong>. It does not provide or replace any government service or official departmental portal.
+      </div>
+
+      <div class="summary-box">
+        <strong>Key Points:</strong> RailAllowance is an offline helper tool for logging duties and estimating Travelling Allowance (TA) and Night Duty Allowance (NDA). Always verify rates, entries, and exported PDF totals against current departmental rules before submitting any claim.
+      </div>
+
+      <h2>1. Acceptance of Terms</h2>
+      <p>
+        By downloading, installing, or using <strong>RailAllowance</strong> (<code>com.railallowance.app</code>), you agree to be bound by these Terms of Service, Disclaimer &amp; Copyright Notice, as well as our <a href="./index.html">Privacy Policy</a>. If you do not agree to these terms, please uninstall and discontinue using the app.
+      </p>
+
+      <h2>2. No Government Affiliation</h2>
+      <p>
+        RailAllowance is created solely by an independent developer (<strong>Harsh Pandit</strong>) as a convenience logbook and calculation utility. References to terms such as Indian Railways, zones, divisions, station codes, pay levels, TA, or NDA are strictly descriptive so users can organize their personal duty records. Nothing in this app should be interpreted as an official communication, rulebook, or authorization from any railway authority or government body.
+      </p>
+
+      <h2>3. Calculation &amp; Accuracy Disclaimer</h2>
+      <p>
+        All Travelling Allowance (TA), Night Duty Allowance (NDA), percentage slabs, night-duty hours, monthly summaries, and printable A4 PDF documents generated by RailAllowance are provided <strong>for personal reference and estimation purposes only</strong>.
+      </p>
+      <ul>
+        <li>Allowance rules, pay scales, rate circulars, and formatting requirements may change from time to time or vary by zone/division.</li>
+        <li>You are solely responsible for reviewing and verifying every journey entry, rate, allowance rule, and calculated total before relying on or submitting any PDF or figure to your employer or department.</li>
+        <li>The developer does not guarantee that the app's calculations or PDF layouts will be accepted by any specific office or authority.</li>
+      </ul>
+
+      <h2>4. License &amp; Permitted Use</h2>
+      <p>
+        Subject to your compliance with these terms, you are granted a limited, personal, non-exclusive, non-transferable, revocable license to install and use RailAllowance on Android devices you own or control. You agree <strong>not</strong> to:
+      </p>
+      <ul>
+        <li>Copy, modify, translate, reverse engineer, decompile, or attempt to extract the source code of the app, except as permitted by applicable law.</li>
+        <li>Rent, lease, sell, sublicense, or redistribute the app or create derivative works for commercial exploitation.</li>
+        <li>Remove, obscure, or alter any copyright, disclaimer, or attribution notices within the app or generated documents.</li>
+        <li>Use the app for any unlawful, fraudulent, or misleading purpose, including falsifying duty records or allowance claims.</li>
+      </ul>
+
+      <h2>5. Your Data &amp; Backups</h2>
+      <p>
+        RailAllowance is an offline-first app with no developer-operated cloud servers. All profile details and duty logs remain on your device (and, if enabled on your device, inside your own encrypted Google account via Android Auto Backup). See our <a href="./index.html">Privacy Policy</a> for full details.
+      </p>
+      <p>
+        Because we do not store copies of your records, we cannot recover data lost due to uninstalling the app, clearing storage, using <strong>Settings &rarr; Delete Account</strong>, device damage, or disabled backups. You are responsible for keeping your own backups or exported PDF copies of important records.
+      </p>
+
+      <h2>6. Free Trial &amp; Future Paid Plans</h2>
+      <p>
+        RailAllowance may offer a 2-month free trial tracked locally on your device. If paid subscription plans (such as monthly or yearly RailAllowance Pro plans) are made available through Google Play Billing:
+      </p>
+      <ul>
+        <li>Prices, taxes, billing cycles, renewals, cancellations, and refunds will be displayed clearly in Google Play and governed by Google Play's terms and refund policies.</li>
+        <li>The developer may modify future plan pricing or features with appropriate notice through the Play Store listing or in-app messages.</li>
+      </ul>
+
+      <h2>7. Copyright &amp; Intellectual Property</h2>
+      <p>
+        <strong>&copy; 2026 Harsh Pandit. All rights reserved.</strong>
+      </p>
+      <p>
+        The RailAllowance application, including its original source code, interface design, layout, custom graphics, app icon, branding, and accompanying documentation, is protected by copyright and applicable intellectual property laws and remains the property of <strong>Harsh Pandit</strong>.
+      </p>
+      <p>
+        Any third-party open-source libraries used within the app remain subject to their respective open-source licenses. Any third-party names, logos, or trademarks referenced descriptively (including references to railways, zones, divisions, or station names) belong to their respective owners and are not claimed by RailAllowance.
+      </p>
+
+      <h2>8. Disclaimer of Warranties</h2>
+      <p>
+        RailAllowance is provided on an <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong> basis without warranties of any kind, whether express or implied, including but not limited to implied warranties of merchantability, fitness for a particular purpose, accuracy, reliability, or uninterrupted availability.
+      </p>
+
+      <h2>9. Limitation of Liability</h2>
+      <p>
+        To the maximum extent permitted by applicable law, the developer shall not be liable for any direct, indirect, incidental, consequential, or special damages—including rejected or delayed allowance claims, payroll discrepancies, calculation errors, data loss, or device issues—arising from or relating to your use of or inability to use RailAllowance, even if advised of the possibility of such damages.
+      </p>
+
+      <h2>10. Changes to the App &amp; These Terms</h2>
+      <p>
+        We may update, modify, or discontinue features of RailAllowance and may revise these Terms of Service, Disclaimer &amp; Copyright Notice from time to time. Updated versions will be posted on this page with a revised <strong>Last Updated</strong> date. Continued use of the app after updates constitutes acceptance of the revised terms.
+      </p>
+
+      <h2>11. Governing Law</h2>
+      <p>
+        These terms are governed by and construed in accordance with the laws of <strong>India</strong>, without regard to conflict-of-law principles, while respecting any mandatory consumer protection laws applicable in your jurisdiction.
+      </p>
+
+      <h2>12. Contact Us</h2>
+      <p>
+        If you have questions about these terms, copyright notices, or the RailAllowance app, please contact:
+      </p>
+      <div class="contact-box">
+        <p><strong>App Name:</strong> RailAllowance (<code>com.railallowance.app</code>)</p>
+        <p><strong>Developer / Copyright Holder:</strong> Harsh Pandit</p>
+        <p><strong>Email:</strong> <a href="mailto:railallowance1@gmail.com">railallowance1@gmail.com</a></p>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 Harsh Pandit &middot; RailAllowance &middot; Independent utility app, not affiliated with Indian Railways.<br />
+      <a href="./index.html">Privacy Policy</a> &middot; <a href="./terms.html">Terms, Disclaimer &amp; Copyright</a>
+    </footer>
+  </main>
+</body>
+</html>
