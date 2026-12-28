@@ -11,7 +11,7 @@
       --surface: #ffffff;
       --text: #1a2433;
       --text-muted: #526071;
-      --brand: #002b52;
+      --brand: #00355f;
       --brand-soft: #eaf1f8;
       --border: #dde3ea;
       --warn-bg: #fff8eb;
@@ -51,7 +51,7 @@
     }
 
     header {
-      background-color: #002b52;
+      background-color: #00355f;
       color: #ffffff;
       padding: 36px 20px 32px;
       text-align: center;
@@ -113,7 +113,7 @@
 
     .nav-link.active {
       background: #ffffff;
-      color: #002b52;
+      color: #00355f;
       border-color: #ffffff;
     }
 
@@ -250,7 +250,7 @@
     <div class="meta-pills">
       <span class="pill">Package: com.railallowance.app</span>
       <span class="pill">Effective Date: December 25, 2026</span>
-      <span class="pill">Last Updated: December 25, 2026</span>
+      <span class="pill">Last Updated: December 28, 2026</span>
     </div>
     <nav class="nav-links" aria-label="Legal documents">
       <a class="nav-link active" href="./index.html">Privacy Policy</a>
@@ -266,7 +266,7 @@
       </div>
 
       <div class="summary-box">
-        <strong>Short Summary:</strong> RailAllowance is an offline-first app. All records you enter are stored locally on your device. We do <strong>not</strong> operate a backend server to collect your data, we do <strong>not</strong> show ads, we do <strong>not</strong> use third-party analytics or tracking SDKs, and we do <strong>not</strong> sell or share your personal information.
+        <strong>Short Summary:</strong> Your crew profile and duty logs are stored locally on your device — we do <strong>not</strong> upload them to any developer server, show ads, or sell your personal data. Only limited subscription/purchase metadata is processed through <strong>Google Play Billing</strong> and <strong>RevenueCat</strong> to verify free trials and Pro subscriptions.
       </div>
 
       <h2>1. Scope</h2>
@@ -286,7 +286,7 @@
           <strong>Duty Log Entries (entered by you):</strong> Date, entry type (duty, rest, or leave), claim mode, train number, origin and destination stations, departure and arrival dates/times, distance (km), journey objective, Night Duty Allowance (NDA) on-duty/off-duty timestamps, and calculated TA/NDA records and monthly summaries.
         </li>
         <li>
-          <strong>Local App Preferences &amp; Metadata:</strong> Light/dark theme choice, local install date and trial status, and—if you grant access via Android's folder picker—the saved Downloads folder URI so subsequent PDF exports can be saved with one tap.
+          <strong>Local App Preferences &amp; Metadata:</strong> Light/dark theme choice and—if you grant access via Android's folder picker—the saved Downloads folder URI so subsequent PDF exports can be saved with one tap.
         </li>
       </ul>
       <p>
@@ -316,16 +316,19 @@
 
       <h2>5. Data Collection, Sharing &amp; Third Parties</h2>
       <ul>
-        <li><strong>No Ads &amp; No Tracking:</strong> RailAllowance does not include advertising SDKs, third-party analytics, or behavioral tracking tools.</li>
-        <li><strong>No Sale of Data:</strong> We do not collect, sell, rent, or trade your personal or employment information.</li>
+        <li><strong>No Ads &amp; No Behavioral Tracking:</strong> RailAllowance does not include advertising SDKs or third-party marketing/behavioral analytics trackers.</li>
+        <li><strong>No Sale of Data:</strong> We do not sell, rent, or trade your personal or employment information.</li>
         <li>
-          <strong>Platform Services You Control:</strong> Data leaves your device only through Android/Google platform features you control or invoke—specifically Android Auto Backup (if enabled on your device) and any app or printer you choose when exporting, sharing, or printing a PDF.
+          <strong>Subscription Management (RevenueCat &amp; Google Play):</strong> To verify free trial eligibility, validate purchases, prevent fraud, and restore active subscriptions across reinstalls, RailAllowance uses <strong>RevenueCat</strong> (<code>react-native-purchases</code>) together with <strong>Google Play Billing</strong>. RevenueCat receives an anonymous app user ID, subscription/entitlement status, Google Play purchase tokens, and basic technical information (such as app version, platform/OS, currency/country, and request timestamp/IP address). Your crew profile details (name, PF number, pay details) and duty logs are <strong>never</strong> sent to RevenueCat. See <a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat's Privacy Policy</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> for details.
+        </li>
+        <li>
+          <strong>Platform Services You Control:</strong> Your duty logs and profile leave your device only through Android features you control or invoke—specifically Android Auto Backup (if enabled on your device) and any app or printer you choose when exporting, sharing, or printing a PDF.
         </li>
       </ul>
 
       <h2>6. Free Trial &amp; In-App Subscriptions</h2>
       <p>
-        RailAllowance tracks its 2-month free trial period locally on your device. If paid subscriptions or in-app purchases are offered through Google Play Billing, all payment transactions are processed securely by Google Play under Google's terms and privacy policy. RailAllowance does not collect or store your credit card, debit card, bank account, or UPI details.
+        RailAllowance Pro subscriptions and any eligible free trial offers are processed through <strong>Google Play Billing</strong> and verified via <strong>RevenueCat</strong> (with offline entitlement caching so your active access works even without internet). Free trial eligibility is determined by Google Play for your Google account. All payment transactions are handled securely by Google Play under Google's terms and privacy policy — RailAllowance does <strong>not</strong> collect or store your credit card, debit card, bank account, or UPI details.
       </p>
 
       <h2>7. Data Security</h2>
@@ -344,6 +347,7 @@
         <li><strong>Delete Account (All Local Data):</strong> Inside <strong>Settings &rarr; Delete Account</strong> permanently deletes your saved crew profile and all duty logs stored on the device.</li>
         <li><strong>Clear Storage / Uninstall:</strong> You can also clear app data in <strong>Android Settings &rarr; Apps &rarr; RailAllowance &rarr; Storage</strong> or uninstall the app to remove all local databases and preferences.</li>
         <li><strong>Delete Cloud Backup Copy:</strong> If Android Auto Backup is enabled on your device, you can manage or delete the app's backup under <strong>Android Settings &rarr; Google &rarr; Backup</strong>.</li>
+        <li><strong>Subscriptions &amp; Purchase Records:</strong> Deleting local app data or uninstalling RailAllowance does <strong>not</strong> cancel an active Google Play subscription. Manage or cancel anytime in <a href="https://play.google.com/store/account/subscriptions?package=com.railallowance.app" target="_blank" rel="noopener noreferrer">Google Play &rarr; Subscriptions</a>. To request assistance regarding subscription records processed via RevenueCat, email <a href="mailto:railallowance1@gmail.com">railallowance1@gmail.com</a>.</li>
       </ul>
 
       <h2>9. Children's Privacy</h2>
@@ -353,7 +357,7 @@
 
       <h2>10. Changes to This Privacy Policy</h2>
       <p>
-        We may update this Privacy Policy from time to time (for example, when adding new features such as Google Play Billing). Any changes will be posted on this page with an updated <strong>Last Updated</strong> date.
+        We may update this Privacy Policy from time to time to reflect app updates, third-party service changes, or legal requirements. Any changes will be posted on this page with an updated <strong>Last Updated</strong> date.
       </p>
 
       <h2>11. Contact Us</h2>
